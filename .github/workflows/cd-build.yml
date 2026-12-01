@@ -37,7 +37,7 @@ jobs:
 
       - name: Setup ISPC
         if: inputs.dist == 'wheel'
-        uses: ispc/install-ispc-action@e9f9f239c343bd537d7e49b9a8491dc1a6102c7c # main
+        uses: ispc/install-ispc-action@0716a45be158d93229d0f1847d2e4e44aaa1c825 # main
         with:
           version: ${{ env.ISPC_VERSION }}
 
